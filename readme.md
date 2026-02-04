@@ -1,9 +1,3 @@
-Absolutely — here’s a **clean, human-written README** you can drop straight into your project.
-It’s written like a **real ML learner / engineer**, not AI-ish, and it explains *why* XOR matters (which interviewers love).
-
-You can copy-paste this as `README.md`.
-
----
 
 # XOR Problem – Neural Network from Scratch & scikit-learn
 
@@ -151,14 +145,3 @@ python xor_from_scratch.py
 ## 🧑‍💻 Author
 
 **Tanishk Kumar Shandilya**
-
----
-
-If you want, I can also:
-
-* Tighten this for **GitHub recruiters**
-* Rewrite it in a **more academic / research tone**
-* Add a **Results section with screenshots**
-* Make it **resume-optimized**
-
-Just tell me how you want to position this project 🚀
